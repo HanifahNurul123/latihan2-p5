@@ -1,0 +1,109 @@
+body {
+    background: linear-gradient(to bottom right, #ffd6ec, #ffeefc);
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    padding: 30px;
+    color: #5c3a57;
+}
+
+h1 {
+    text-align: center;
+    color: #d14d85;
+    text-shadow: 1px 1px 2px #fff;
+}
+
+
+form {
+    background-color: #fff0f7;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(255, 182, 193, 0.6);
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+input:focus {
+    border-color: #ff69b4;
+    outline: none;
+}
+
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ff85c1;
+}
+
+
+#errorMessage {
+    color: red;
+    font-size: 13px;
+    display: block;
+    margin-top: 5px;
+}
+
+#daftar {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#daftar li {
+    background-color: #ffe4f2;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0 5px rgba(255, 182, 193, 0.4);
+}
+
+#daftar li.selesai {
+    text-decoration: line-through;
+    color: #999;
+    background-color: #fcddec;
+}
+
+.hapus-btn, .edit-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.hapus-btn:hover {
+    transform: scale(1.2);
+}
+
+.edit-btn:hover {
+    transform: scale(1.2);
+}
+
+.invalid {
+    border-color: red;
+}
+
+.valid {
+    border-color: green;
+}
